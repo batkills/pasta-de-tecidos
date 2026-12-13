@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title> Loja Tecidos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <a class="marca" href="#inicio"> Loja Tecidos </a>
+    <nav aria-label="Principal">
+      <a href="#colecao">Coleção</a>
+      <a href="#oficio">Ofício</a>
+      <a href="#visita">Visita</a>
+    </nav>
+    <button class="sacola" id="sacola" type="button" aria-label="Sacola de compras">
+      Sacola (<span id="contagem">0</span>)
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-texto">
+        <h1>Roupa feita para durar uma vida inteira.</h1>
+        <p>Ternos, camisas e acessórios cortados à mão no Centro do Rio desde 1953. Tecidos de lã, algodão e seda, costurados para envelhecer bem.</p>
+        <a class="botao" href="#colecao">Ver a coleção</a>
+      </div>
+      <figure class="hero-tecido" aria-label="Amostra de tecido risca de giz">
+        <figcaption>Lã fria 280 g, risca de giz azul-marinho</figcaption>
+      </figure>
+    </section>
+
+    <section class="colecao" id="colecao">
+      <h2>Coleção de inverno</h2>
+      <div class="filtros" role="group" aria-label="Filtrar por categoria">
+        <button type="button" class="filtro ativo" data-cat="todos">Tudo</button>
+        <button type="button" class="filtro" data-cat="ternos">Ternos</button>
+        <button type="button" class="filtro" data-cat="camisas">Camisas</button>
+        <button type="button" class="filtro" data-cat="acessorios">Acessórios</button>
+      </div>
+      <div class="grade" id="grade"></div>
+    </section>
+
+    <section class="oficio" id="oficio">
+      <h2>O ofício</h2>
+      <div class="oficio-colunas">
+        <p><strong>Corte à mão.</strong> Cada peça é riscada no tecido com giz e cortada por um alfaiate, não por uma máquina.</p>
+        <p><strong>Duas provas.</strong> Você prova a peça em andamento e depois pronta, e os ajustes estão incluídos no preço.</p>
+        <p><strong>Conserto vitalício.</strong> Barras, forros e botões são refeitos na nossa oficina, sempre que precisar.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape" id="visita">
+    <h2>Venha nos visitar</h2>
+    <p>Rua do Urugua, 67, Centro, Rio de Janeiro</p>
+    <p>Segunda a sábado, das 9h às 18h</p>
+  </footer>
+
+  <p class="aviso" id="aviso" role="status" aria-live="polite"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
